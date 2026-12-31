@@ -2,7 +2,7 @@
 
 A small React scene of agents at work: queues, seats, finished items, fed by a server over SSE. Birds sort the mail, letters fly from the inbox to a desk to the outgoing rack. The one hard idea is **honest motion**: every movement on the screen traces back to a fact in the data. When the data stops, so does the scene, and it says how old its last fact is.
 
-![A harbour post office: birds stamp letters at their desks, one letter flies from a desk to the outgoing rack](docs/scene.png)
+![A harbour post office: three birds at their desks between the inbox and the rack of sent letters](docs/scene.png)
 
 ```mermaid
 flowchart LR
