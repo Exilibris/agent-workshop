@@ -1,0 +1,48 @@
+{"t":0,"message":{"type":"snapshot","items":[{"id":"m3","label":"Shore 4","place":"inbox"},{"id":"m4","label":"Cove 5","place":"inbox"},{"id":"m5","label":"Bay 6","place":"inbox"},{"id":"m6","label":"Reef 7","place":"inbox"},{"id":"m7","label":"Dune 8","place":"inbox"},{"id":"m8","label":"Fern 9","place":"inbox"},{"id":"m1","label":"Drift 2","place":"sort/1"},{"id":"m2","label":"Cedar 3","place":"seal/1"},{"id":"m0","label":"Lagoon 1","place":"sent"}],"seats":{"sort/1":{"agent":"Wren","state":"working"},"sort/2":{"agent":"Pico","state":"idle"},"seal/1":{"agent":"Kit","state":"working"}},"counts":{"inbox":9,"sent":1}}}
+{"t":1100,"message":{"type":"move","id":"m2","from":"seal/1","to":"sent","counts":{"sent":2}}}
+{"t":3000,"message":{"type":"move","id":"m1","from":"sort/1","to":"seal/1"}}
+{"t":5000,"message":{"type":"move","id":"m3","from":"inbox","to":"sort/1","counts":{"inbox":8}}}
+{"t":7500,"message":{"type":"move","id":"m4","from":"inbox","to":"sort/2","counts":{"inbox":7}}}
+{"t":8200,"message":{"type":"seat","place":"sort/2","seat":{"agent":"Pico","state":"working"}}}
+{"t":12000,"message":{"type":"add","item":{"id":"m11","label":"Cliff 12","place":"inbox"},"counts":{"inbox":8}}}
+{"t":21100,"message":{"type":"move","id":"m1","from":"seal/1","to":"sent","counts":{"sent":3}}}
+{"t":23000,"message":{"type":"move","id":"m4","from":"sort/2","to":"seal/1"}}
+{"t":26000,"message":{"type":"move","id":"m5","from":"inbox","to":"sort/2"}}
+{"t":29000,"message":{"type":"count","counts":{"inbox":7}}}
+{"t":32000,"message":{"type":"add","item":{"id":"m12","label":"Lagoon 13","place":"inbox"},"counts":{"inbox":8}}}
+{"t":41100,"message":{"type":"move","id":"m4","from":"seal/1","to":"sent","counts":{"sent":4}}}
+{"t":43000,"message":{"type":"move","id":"m3","from":"sort/1","to":"seal/1"}}
+{"t":46000,"message":{"type":"move","id":"m6","from":"inbox","to":"sort/1","counts":{"inbox":7}}}
+{"t":48000,"message":{"type":"seat","place":"sort/2","seat":{"agent":"Pico","state":"stuck"}}}
+{"t":52000,"message":{"type":"add","item":{"id":"m13","label":"Drift 14","place":"inbox"},"counts":{"inbox":8}}}
+{"t":55000,"message":{"type":"seat","place":"sort/2","seat":{"agent":"Pico","state":"working"}}}
+{"t":61100,"message":{"type":"move","id":"m3","from":"seal/1","to":"sent","counts":{"sent":5}}}
+{"t":63000,"message":{"type":"move","id":"m5","from":"sort/2","to":"seal/1"}}
+{"t":66000,"message":{"type":"move","id":"m7","from":"inbox","to":"sort/2","counts":{"inbox":7}}}
+{"t":72000,"message":{"type":"add","item":{"id":"m14","label":"Cedar 15","place":"inbox"},"counts":{"inbox":8}}}
+{"t":81100,"message":{"type":"move","id":"m5","from":"seal/1","to":"sent","counts":{"sent":6}}}
+{"t":83000,"message":{"type":"move","id":"m6","from":"sort/1","to":"seal/1"}}
+{"t":86000,"message":{"type":"move","id":"m8","from":"inbox","to":"sort/1","counts":{"inbox":7}}}
+{"t":88000,"message":{"type":"seat","place":"sort/2","seat":{"agent":"Pico","state":null}}}
+{"t":92000,"message":{"type":"add","item":{"id":"m15","label":"Shore 16","place":"inbox"},"counts":{"inbox":8}}}
+{"t":95000,"message":{"type":"seat","place":"sort/2","seat":{"agent":"Pico","state":"working"}}}
+{"t":101100,"message":{"type":"move","id":"m6","from":"seal/1","to":"sent","counts":{"sent":7}}}
+{"t":103000,"message":{"type":"move","id":"m7","from":"sort/2","to":"seal/1"}}
+{"t":103800,"message":{"type":"seat","place":"sort/2","seat":{"agent":"Pico","state":"idle"}}}
+{"t":109000,"message":{"type":"move","id":"m11","from":"inbox","to":"sort/2","counts":{"inbox":7}}}
+{"t":109800,"message":{"type":"seat","place":"sort/2","seat":{"agent":"Pico","state":"working"}}}
+{"t":112000,"message":{"type":"add","item":{"id":"m16","label":"Cove 17","place":"inbox"},"counts":{"inbox":8}}}
+{"t":121100,"message":{"type":"move","id":"m7","from":"seal/1","to":"sent","counts":{"sent":8}}}
+{"t":123000,"message":{"type":"move","id":"m8","from":"sort/1","to":"seal/1"}}
+{"t":126000,"message":{"type":"move","id":"m12","from":"inbox","to":"sort/1","counts":{"inbox":7}}}
+{"t":129000,"message":{"type":"remove","id":"m0","from":"sent","counts":{"sent":7}}}
+{"t":132000,"message":{"type":"add","item":{"id":"m17","label":"Bay 18","place":"inbox"},"counts":{"inbox":8}}}
+{"t":141100,"message":{"type":"move","id":"m8","from":"seal/1","to":"sent","counts":{"sent":8}}}
+{"t":143000,"message":{"type":"move","id":"m11","from":"sort/2","to":"seal/1"}}
+{"t":146000,"message":{"type":"move","id":"m13","from":"inbox","to":"sort/2","counts":{"inbox":7}}}
+{"t":152000,"message":{"type":"add","item":{"id":"m18","label":"Reef 19","place":"inbox"},"counts":{"inbox":8}}}
+{"t":161100,"message":{"type":"move","id":"m11","from":"seal/1","to":"sent","counts":{"sent":9}}}
+{"t":163000,"message":{"type":"move","id":"m12","from":"sort/1","to":"seal/1"}}
+{"t":164500,"message":{"type":"seat","place":"sort/1","seat":null}}
+{"t":172000,"message":{"type":"add","item":{"id":"m19","label":"Dune 20","place":"inbox"},"counts":{"inbox":9}}}
+{"t":180000,"message":{"type":"same"}}
